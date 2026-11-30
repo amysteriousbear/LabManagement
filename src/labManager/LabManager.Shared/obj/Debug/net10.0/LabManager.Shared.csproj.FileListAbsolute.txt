@@ -1,0 +1,11 @@
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\bin\Debug\net10.0\LabManager.Shared.deps.json
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\bin\Debug\net10.0\LabManager.Shared.dll
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\bin\Debug\net10.0\LabManager.Shared.pdb
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.GeneratedMSBuildEditorConfig.editorconfig
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.AssemblyInfoInputs.cache
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.AssemblyInfo.cs
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.csproj.CoreCompileInputs.cache
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.dll
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\refint\LabManager.Shared.dll
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.pdb
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\ref\LabManager.Shared.dll

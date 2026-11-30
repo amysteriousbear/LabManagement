@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Dowload\\LabManager\\src\\labManager\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\interfaces\\iclientmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\interfaces\\iclientmodule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\interfaces\\ieventlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\interfaces\\ieventlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\interfaces\\imessagedispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\interfaces\\imessagedispatcher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\protocol\\tcpframing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\protocol\\tcpframing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\protocol\\packet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\protocol\\packet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\protocol\\packettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\protocol\\packettype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DC250F2-CA44-CBB5-541A-48EA4547C93F}|..\\..\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj|d:\\dowload\\labmanager\\tests\\labmanager.testclient\\labmanager.testclient.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|d:\\dowload\\labmanager\\src\\labmanager\\labmanager.shared\\labmanager.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1658EF4C-A157-BC67-B705-0BD0D56E6585}|LabManager.Shared\\LabManager.Shared.csproj|solutionrelative:labmanager.shared\\labmanager.shared.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FBBDD61-14B0-7E85-120A-767B4C48CA9C}|..\\..\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj|d:\\dowload\\labmanager\\tests\\labmanager.mockrunner\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D8B614E-8416-4603-97AD-7DC3CAF14E03}|LabManager.Client\\LabManager.Client.csproj|D:\\Dowload\\LabManager\\src\\labManager\\labmanager.client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5D8B614E-8416-4603-97AD-7DC3CAF14E03}|LabManager.Client\\LabManager.Client.csproj|solutionrelative:labmanager.client\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5ADEA4CD-D927-436A-A153-CBC6319559B5}|LabManager.Server\\LabManager.Server.csproj|D:\\Dowload\\LabManager\\src\\labManager\\labmanager.server\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5ADEA4CD-D927-436A-A153-CBC6319559B5}|LabManager.Server\\LabManager.Server.csproj|solutionrelative:labmanager.server\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5DC250F2-CA44-CBB5-541A-48EA4547C93F}|..\\..\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj|d:\\dowload\\labmanager\\tests\\labmanager.testclient\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IClientModule.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Interfaces\\IClientModule.cs",
+              "RelativeDocumentMoniker": "LabManager.Shared\\Interfaces\\IClientModule.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Interfaces\\IClientModule.cs*",
+              "RelativeToolTip": "LabManager.Shared\\Interfaces\\IClientModule.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:18:30.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IEventLogger.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Interfaces\\IEventLogger.cs",
+              "RelativeDocumentMoniker": "LabManager.Shared\\Interfaces\\IEventLogger.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Interfaces\\IEventLogger.cs*",
+              "RelativeToolTip": "LabManager.Shared\\Interfaces\\IEventLogger.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:17:44.275Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IMessageDispatcher.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Interfaces\\IMessageDispatcher.cs",
+              "RelativeDocumentMoniker": "LabManager.Shared\\Interfaces\\IMessageDispatcher.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Interfaces\\IMessageDispatcher.cs*",
+              "RelativeToolTip": "LabManager.Shared\\Interfaces\\IMessageDispatcher.cs*",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:16:47.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TcpFraming.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Protocol\\TcpFraming.cs",
+              "RelativeDocumentMoniker": "LabManager.Shared\\Protocol\\TcpFraming.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Protocol\\TcpFraming.cs*",
+              "RelativeToolTip": "LabManager.Shared\\Protocol\\TcpFraming.cs*",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAgwFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:13:12.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PacketType.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Protocol\\PacketType.cs",
+              "RelativeDocumentMoniker": "LabManager.Shared\\Protocol\\PacketType.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Protocol\\PacketType.cs*",
+              "RelativeToolTip": "LabManager.Shared\\Protocol\\PacketType.cs*",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:12:27.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Packet.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Protocol\\Packet.cs",
+              "RelativeDocumentMoniker": "LabManager.Shared\\Protocol\\Packet.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\Protocol\\Packet.cs*",
+              "RelativeToolTip": "LabManager.Shared\\Protocol\\Packet.cs*",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T04:11:30.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LabManager.TestClient.csproj",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj",
+              "RelativeDocumentMoniker": "..\\..\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj",
+              "ToolTip": "D:\\Dowload\\LabManager\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj*",
+              "RelativeToolTip": "..\\..\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-29T14:46:50.101Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LabManager.Shared.csproj",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
+              "RelativeDocumentMoniker": "LabManager.Shared\\LabManager.Shared.csproj",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj*",
+              "RelativeToolTip": "LabManager.Shared\\LabManager.Shared.csproj*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-29T14:46:43.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\Form1.cs",
+              "RelativeDocumentMoniker": "..\\..\\tests\\LabManager.MockRunner\\Form1.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\Form1.cs [Design]",
+              "RelativeToolTip": "..\\..\\tests\\LabManager.MockRunner\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:27:41.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\tests\\LabManager.TestClient\\Program.cs",
+              "RelativeDocumentMoniker": "..\\..\\tests\\LabManager.TestClient\\Program.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\tests\\LabManager.TestClient\\Program.cs",
+              "RelativeToolTip": "..\\..\\tests\\LabManager.TestClient\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:26:50.404Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\Form1.cs",
+              "RelativeDocumentMoniker": "LabManager.Client\\Form1.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\Form1.cs [Design]",
+              "RelativeToolTip": "LabManager.Client\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:15:54.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Server\\Form1.cs",
+              "RelativeDocumentMoniker": "LabManager.Server\\Form1.cs",
+              "ToolTip": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Server\\Form1.cs [Design]",
+              "RelativeToolTip": "LabManager.Server\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-29T10:15:31.817Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
