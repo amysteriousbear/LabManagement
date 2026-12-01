@@ -1,7 +1,7 @@
 <Solution>
   <Project Path="../../tests/LabManager.MockRunner/LabManager.MockRunner.csproj" />
   <Project Path="../../tests/LabManager.TestClient/LabManager.TestClient.csproj" />
-  <Project Path="LabManager.Client/LabManager.Client.csproj" />
-  <Project Path="LabManager.Server/LabManager.Server.csproj" />
+  <Project Path="LabManager.Client/LabManager.Student.csproj" />
+  <Project Path="LabManager.Server/LabManager.Teacher.csproj" />
   <Project Path="LabManager.Shared/LabManager.Shared.csproj" />
 </Solution>

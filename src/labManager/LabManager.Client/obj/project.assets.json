@@ -32,9 +32,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\LabManager.Client.csproj",
-      "projectName": "LabManager.Client",
-      "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\LabManager.Client.csproj",
+      "projectUniqueName": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\LabManager.Student.csproj",
+      "projectName": "LabManager.Student",
+      "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\LabManager.Student.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
       "outputPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Client\\obj\\",
       "projectStyle": "PackageReference",

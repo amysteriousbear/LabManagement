@@ -18,3 +18,4 @@ D:\Dowload\LabManager\tests\LabManager.MockRunner\obj\Debug\net10.0-windows\refi
 D:\Dowload\LabManager\tests\LabManager.MockRunner\obj\Debug\net10.0-windows\LabManager.MockRunner.pdb
 D:\Dowload\LabManager\tests\LabManager.MockRunner\obj\Debug\net10.0-windows\LabManager.MockRunner.genruntimeconfig.cache
 D:\Dowload\LabManager\tests\LabManager.MockRunner\obj\Debug\net10.0-windows\ref\LabManager.MockRunner.dll
+D:\Dowload\LabManager\tests\LabManager.MockRunner\obj\Debug\net10.0-windows\LabManager.MockRunner.sourcelink.json

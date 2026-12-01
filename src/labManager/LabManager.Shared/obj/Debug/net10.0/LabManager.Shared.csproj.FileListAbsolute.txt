@@ -9,3 +9,4 @@ D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabMana
 D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\refint\LabManager.Shared.dll
 D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.pdb
 D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\ref\LabManager.Shared.dll
+D:\Dowload\LabManager\src\labManager\LabManager.Shared\obj\Debug\net10.0\LabManager.Shared.sourcelink.json
