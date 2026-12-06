@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LabManager.TestClient")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+329bbc944a0e1bdb79e52ab3bab3ba3c9ab4d8d1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d6bf8f64a524ce50b9072eb7a43f252b33198be2")]
 [assembly: System.Reflection.AssemblyProductAttribute("LabManager.TestClient")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LabManager.TestClient")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
+      "projectUniqueName": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
       "projectName": "LabManager.Shared",
-      "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
+      "projectPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\obj\\",
+      "outputPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",

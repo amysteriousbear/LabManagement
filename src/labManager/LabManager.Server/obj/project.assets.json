@@ -32,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Server\\LabManager.Teacher.csproj",
+      "projectUniqueName": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Server\\LabManager.Teacher.csproj",
       "projectName": "LabManager.Teacher",
-      "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Server\\LabManager.Teacher.csproj",
+      "projectPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Server\\LabManager.Teacher.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Server\\obj\\",
+      "outputPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Server\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -54,8 +54,8 @@
           "framework": "net10.0-windows7.0",
           "targetAlias": "net10.0-windows",
           "projectReferences": {
-            "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj": {
-              "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj"
+            "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj": {
+              "projectPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj"
             }
           }
         }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "LrtCFSRBelU=",
+  "dgSpecHash": "aD55YjK9ijA=",
   "success": true,
-  "projectFilePath": "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj",
+  "projectFilePath": "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "vWskPcNuQEs=",
+  "dgSpecHash": "O99UPi9M+qQ=",
   "success": true,
-  "projectFilePath": "D:\\Dowload\\LabManager\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj",
+  "projectFilePath": "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.TestClient\\LabManager.TestClient.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }

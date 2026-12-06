@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj": {}
+    "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj": {}
   },
   "projects": {
-    "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj": {
+    "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
+        "projectUniqueName": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
         "projectName": "LabManager.Shared",
-        "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
+        "projectPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\obj\\",
+        "outputPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -341,14 +341,14 @@
         }
       }
     },
-    "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj": {
+    "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj",
+        "projectUniqueName": "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj",
         "projectName": "LabManager.MockRunner",
-        "projectPath": "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj",
+        "projectPath": "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.MockRunner\\LabManager.MockRunner.csproj",
         "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-        "outputPath": "D:\\Dowload\\LabManager\\tests\\LabManager.MockRunner\\obj\\",
+        "outputPath": "D:\\Dowload\\LabManager\\LabManagement\\tests\\LabManager.MockRunner\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Admin\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -366,8 +366,8 @@
             "framework": "net10.0-windows7.0",
             "targetAlias": "net10.0-windows",
             "projectReferences": {
-              "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj": {
-                "projectPath": "D:\\Dowload\\LabManager\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj"
+              "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj": {
+                "projectPath": "D:\\Dowload\\LabManager\\LabManagement\\src\\labManager\\LabManager.Shared\\LabManager.Shared.csproj"
               }
             }
           }
