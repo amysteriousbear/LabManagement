@@ -1,0 +1,24 @@
+## Visual Studio / .NET
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.DotSettings.user
+
+## Build / test output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+TestResults/
+*.log
+
+## NuGet
+*.nupkg
+packages/
+
+## Hệ điều hành
+Thumbs.db
+.DS_Store
